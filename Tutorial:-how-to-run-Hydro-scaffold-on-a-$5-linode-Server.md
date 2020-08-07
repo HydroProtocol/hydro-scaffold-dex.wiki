@@ -5,8 +5,6 @@
 The first part is to get a relayer running on the local machine. Once we get the scaffold running, we'll setup a react development environment and make some simple UI changes. Then we'll commit our UI modifications and deploy it to a production server.
 
 1. Fork the https://github.com/HydroProtocol/hydro-box-dex repository. (You need a github account for this part)
-    1. [Image: Screen Shot 2019-05-02 at 9.37.52 AM.png]
-    2. 
 2. Once you fork the repository, clone it to your local development computer
 3. Follow the README instruction to spin up a running hydro relayer via docker-compose
 
@@ -63,9 +61,6 @@ Setup React
 * clone https://github.com/HydroProtocol/hydro-box-dex
 * open docker-compose.yaml
     * Under `web:` and the nested `environment:` section, change the IP address from localhost to the IP of your linode server
-    * [Image: Screen Shot 2019-05-02 at 9.52.10 AM.png]
-
-
 
 * Follow the instruction as you did on localhost, by running
     * ``docker-compose pull && docker-compose up -d`
